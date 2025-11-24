@@ -1,0 +1,25 @@
+<RCC>
+    <qresource prefix="/">
+        <file>assets/asphalt_texture.png</file>
+        <file>assets/background.png</file>
+        <file>assets/glass-glare.png</file>
+        <file>assets/a-class.png</file>
+        <file>assets/g-class.png</file>
+        <file>assets/s-class.png</file>
+        <file>assets/terminal.png</file>
+        <file>assets/sprinter.png</file>
+        <file>assets/white-texture.jpg</file>
+        <file>assets/tile-pattern.jpg</file>
+        <file>assets/lcddot.ttf</file>
+        <file>assets/terminal_pre_wash.png</file>
+        <file>assets/terminal_wheelwash.png</file>
+        <file>assets/terminal_drying.png</file>
+        <file>assets/terminal_rinse.png</file>
+        <file>assets/terminal_main_wash.png</file>
+        <file>assets/terminal_active_foam.png</file>
+        <file>assets/terminal_foam_wax.png</file>
+        <file>assets/terminal_insect_repellent.png</file>
+        <file>assets/terminal_underbody.png</file>
+        <file>assets/terminal_polish.png</file>
+    </qresource>
+</RCC>
